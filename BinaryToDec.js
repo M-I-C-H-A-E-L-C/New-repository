@@ -12,6 +12,3 @@ function binaryToDec(binary) {
 
 console.log(binaryToDec("100101010101010111101111"));
 
-function DecToBinary(dec){
-    let BinResult = 0;
-}
